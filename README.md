@@ -78,7 +78,7 @@ If you find this work interesting or build on it, feel free to reference:
 
 ```
 Vaidya, K. (2024). The Data Quality-Quantity Nexus. Course project, MAT1510,
-University of Toronto. https://github.com/KayKv10/data-quality-quantity-nexus
+University of Toronto. https://github.com/kmvaidya/data-quality-quantity-nexus
 ```
 
 ## Author
