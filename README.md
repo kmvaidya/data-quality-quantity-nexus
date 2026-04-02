@@ -83,7 +83,7 @@ University of Toronto. https://github.com/kmvaidya/data-quality-quantity-nexus
 
 ## Author
 
-**Kay (Kshitij) Vaidya** — ML Engineer | BMath Mathematical Physics, University of Waterloo | Graduate Studies in Mathematics, University of Toronto
+**Kshitij Vaidya** — ML Engineer | BMath Mathematical Physics, University of Waterloo | Graduate Studies in Mathematics, University of Toronto
 
 - GitHub: [@KayKv10](https://github.com/KayKv10)
 - LinkedIn: [kmvaidya](https://www.linkedin.com/in/kmvaidya/)
