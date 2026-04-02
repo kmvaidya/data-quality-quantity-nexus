@@ -1,0 +1,16 @@
+# Data
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Training outputs
+*.json
+*.pth
+*.pt
+
+# OS
+.DS_Store
+*:Zone.Identifier
